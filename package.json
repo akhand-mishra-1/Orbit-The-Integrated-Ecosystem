@@ -1,0 +1,8 @@
+{
+  "name": "college-project-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend/erp-frontend run dev",
+    "build": "npm --prefix frontend/erp-frontend run build"
+  }
+}
