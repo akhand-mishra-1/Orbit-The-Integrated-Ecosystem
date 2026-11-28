@@ -1,10 +1,10 @@
 import React from 'react';
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import Stats from './Stats';
 import OrbitVisual from './OrbitVisual';
 import campusPhoto from '../assets/03_campus_hero_photo.png';
 
-export default function Hero({ onOpenAuth, onOpenVideo }) {
+export default function Hero({ onOpenAuth }) {
   return (
     <section id="home" className="relative pt-6 sm:pt-10 pb-12 sm:pb-16 overflow-hidden">
       
@@ -65,15 +65,7 @@ export default function Hero({ onOpenAuth, onOpenVideo }) {
               </button>
 
               {/* Secondary CTA: Watch Video */}
-              <button
-                onClick={onOpenVideo}
-                className="group px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-white hover:bg-gray-50 border border-gray-200 text-[#111827] font-semibold text-sm sm:text-base shadow-sm hover:shadow transition-all duration-200 active:scale-[0.98] flex items-center gap-3"
-              >
-                <div className="w-7 h-7 rounded-full bg-[#FF6500] text-white flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
-                  <Play className="w-3.5 h-3.5 fill-white translate-x-[1px]" />
-                </div>
-                <span>Watch Video</span>
-              </button>
+             
             </div>
 
             {/* Hero Statistics */}

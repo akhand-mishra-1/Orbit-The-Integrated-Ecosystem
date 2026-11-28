@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, Play, Volume2, ShieldCheck, Sparkles } from 'lucide-react';
+import { X, Play, Volume2, ShieldCheck } from 'lucide-react';
 
 export default function VideoModal({ isOpen, onClose }) {
   if (!isOpen) return null;

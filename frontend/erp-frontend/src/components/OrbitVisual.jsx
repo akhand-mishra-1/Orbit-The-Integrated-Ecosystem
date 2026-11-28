@@ -4,6 +4,7 @@ import iconErp from '../assets/icon_erp.svg';
 import iconLms from '../assets/icon_lms.svg';
 import iconAttendance from '../assets/icon_attendance.svg';
 import iconAutoGrading from '../assets/icon_auto_grading.svg';
+import smarterCampusImg from '../assets/Smarter Campus, Brighter Futures.png';
 
 export default function OrbitVisual() {
   const [isOrbiting, setIsOrbiting] = useState(true);
@@ -202,8 +203,8 @@ export default function OrbitVisual() {
       {/* LAYER 6: Decorative Handwritten Notes (Hidden on mobile) */}
       
       {/* Note 1: "Different Modules One Orbit" + Curved Arrow (Top Left) */}
-      <div className="hidden lg:flex flex-col items-center absolute top-[22%] left-[1%] xl:left-[3%] z-20 pointer-events-none select-none">
-        <div className="font-handwriting text-[#FF6500] text-xl xl:text-2xl font-bold leading-tight -rotate-6 tracking-wide drop-shadow-xs text-center">
+      <div className="hidden lg:flex flex-col items-center absolute top-[8%] left-[5%] xl:left-[5%] z-20 pointer-events-none select-none">
+        <div className="font-handwriting text-[#FF6500] text-xl xl:text-2xl font-bold leading-tight -rotate-6 tracking-wide ">
           <span>Different</span><br />
           <span>Modules</span><br />
           <span className="font-extrabold">One Orbit</span>
@@ -234,37 +235,13 @@ export default function OrbitVisual() {
         </svg>
       </div>
 
-      {/* Note 2: "Smarter Campuses Brighter Futures" + Arrow (Top Right) */}
-      <div className="hidden lg:flex flex-col items-center absolute top-[14%] sm:top-[16%] right-[2%] lg:right-[3%] xl:right-[5%] z-20 pointer-events-none select-none">
-        <div className="font-handwriting text-[#FF6500] text-xl xl:text-2xl font-bold leading-tight rotate-3 tracking-wide drop-shadow-xs text-center">
-          <span>Smarter</span><br />
-          <span>Campuses</span><br />
-          <span className="font-extrabold">Brighter Futures</span>
-        </div>
-        {/* Hand-drawn curving arrow pointing left-down */}
-        <svg 
-          width="45" 
-          height="42" 
-          viewBox="0 0 55 50" 
-          fill="none" 
-          className="mt-1 text-[#FF6500]"
-        >
-          <path 
-            d="M 45,6 Q 20,18 10,40" 
-            stroke="#FF6500" 
-            strokeWidth="2.4" 
-            strokeLinecap="round" 
-            fill="none" 
-          />
-          <path 
-            d="M 19,34 L 10,40 L 9,28" 
-            stroke="#FF6500" 
-            strokeWidth="2.4" 
-            strokeLinecap="round" 
-            strokeLinejoin="round" 
-            fill="none" 
-          />
-        </svg>
+      {/* Note 2: "Smarter Campus, Brighter Futures" (Top Right) */}
+      <div className="hidden lg:block absolute top-[7%] sm:top-[1%] right-[1%] lg:right-[1%] xl:right-[1%] z-20 pointer-events-none select-none">
+        <img 
+          src={smarterCampusImg} 
+          alt="Smarter Campus, Brighter Futures" 
+          className="w-44 lg:w-52 xl:w-60 h-auto object-contain  pointer-events-none" 
+        />
       </div>
 
     </div>

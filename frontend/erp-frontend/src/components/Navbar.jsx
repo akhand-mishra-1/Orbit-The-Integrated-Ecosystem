@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Search, ArrowRight, Menu, X, ChevronDown, Sparkles, Shield, BookOpen, Users, CheckCircle2, School, GraduationCap } from 'lucide-react';
 import orbitLogo from '../assets/orbit_logo.png';
 
-export default function Navbar({ onOpenAuth, onOpenSearch }) {
+export default function Navbar({ onOpenAuth, onOpenSearch, onOpenDashboard }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [scrolled, setScrolled] = useState(false);
@@ -148,27 +148,19 @@ export default function Navbar({ onOpenAuth, onOpenSearch }) {
 
         {/* Right side CTAs & Search */}
         <div className="hidden md:flex items-center gap-3.5 sm:gap-4">
-          {/* Search Button */}
+          {/* Student Dashboard Direct Button */}
           <button
-            onClick={onOpenSearch}
-            className="w-10 h-10 rounded-full flex items-center justify-center text-[#111827] hover:bg-gray-100 hover:text-[#FF6500] transition duration-200 focus:outline-none focus:ring-2 focus:ring-[#FF6500]/30"
-            aria-label="Search campus platform"
-            title="Search"
+            onClick={onOpenDashboard}
+            className="px-4 py-2 text-sm font-bold text-[#FF6500] bg-orange-50 hover:bg-orange-100/70 border border-orange-200/60 rounded-full transition-all duration-200 active:scale-[0.98] flex items-center gap-1.5 shadow-2xs"
+            title="Open Student Dashboard"
           >
-            <Search className="w-4 h-4 stroke-[2.2]" />
-          </button>
-
-          {/* Sign In Button */}
-          <button
-            onClick={onOpenAuth}
-            className="px-5 py-2 text-sm font-semibold text-[#FF6500] bg-white border border-[#FF6500] rounded-xl hover:bg-[#FFF1E8]/60 transition-all duration-200 active:scale-[0.98] shadow-sm hover:shadow"
-          >
-            Sign in
+            <GraduationCap className="w-4 h-4" />
+            <span>Student Dashboard</span>
           </button>
 
           {/* Get Started Button */}
           <button
-            onClick={onOpenAuth}
+            onClick={onOpenDashboard}
             className="group px-5 py-2.5 text-sm font-semibold text-white bg-[#FF6500] hover:bg-[#E55A00] rounded-full transition-all duration-200 shadow-sm hover:shadow-md hover:shadow-orange-500/25 active:scale-[0.98] flex items-center gap-2"
           >
             <span>Get Started</span>
@@ -217,13 +209,14 @@ export default function Navbar({ onOpenAuth, onOpenSearch }) {
 
             <div className="pt-4 flex flex-col gap-3">
               <button
-                onClick={() => { setMobileMenuOpen(false); onOpenAuth(); }}
-                className="w-full py-3 text-center font-semibold text-[#FF6500] border border-[#FF6500] rounded-xl bg-white hover:bg-[#FFF1E8]/60 transition"
+                onClick={() => { setMobileMenuOpen(false); onOpenDashboard(); }}
+                className="w-full py-3 text-center font-bold text-[#FF6500] border border-[#FF6500] rounded-xl bg-orange-50 hover:bg-[#FFF1E8]/80 transition flex items-center justify-center gap-2"
               >
-                Sign in
+                <GraduationCap className="w-5 h-5" />
+                <span>Student Dashboard</span>
               </button>
               <button
-                onClick={() => { setMobileMenuOpen(false); onOpenAuth(); }}
+                onClick={() => { setMobileMenuOpen(false); onOpenDashboard(); }}
                 className="w-full py-3 text-center font-semibold text-white bg-[#FF6500] hover:bg-[#E55A00] rounded-xl flex items-center justify-center gap-2 shadow-sm"
               >
                 <span>Get Started</span>
